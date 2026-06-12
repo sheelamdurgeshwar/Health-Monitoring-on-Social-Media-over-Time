@@ -1,0 +1,41 @@
+Admin
+
+View All Users And Authorize
+
+View All Friend Request and Response
+
+Add Health Fileter
+
+View All Health Tweets with Discussion Comments
+
+Capture and View Different Health Monitoring for different geographic regions
+
+Capture and View Different Health Monitoring Based On Disease
+
+View Number of Same Disease in Chart 
+
+View Health Tweet Scores in Chart 
+
+
+User
+
+
+My Profile
+
+Search Friend Track and Find Friend Request
+
+View All My Friends
+
+Create Your Health Tweet
+
+View All My Health Tweets
+
+View and Monitor All My Friends Health Tweets
+
+
+
+Members
+
+
+Health Tweet Name,Select Tweet image,Health Details Description,Tweet Owner,Tweet Data and Time,Retweet
+
